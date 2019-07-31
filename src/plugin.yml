@@ -1,0 +1,8 @@
+# Display
+name: ItemBloquer
+author: GuillaumeVDN
+website: www.guillaumevdn.com
+# Techy
+api-version: 1.13
+version: 1.0.0
+main: com.guillaumevdn.itembloquer.Main

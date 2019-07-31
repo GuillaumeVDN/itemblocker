@@ -1,0 +1,9 @@
+# Configuration file for ItemBloquer
+
+# Items
+
+items:
+  example:
+    type: WOODEN_HOE
+    durability: 154
+    unbreakable: true
